@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+requests
+sentence-transformers
+chromadb
+vaderSentiment
